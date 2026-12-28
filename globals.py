@@ -204,4 +204,4 @@ Final Answer: I updated cell C12 in "Proj Plan" to "Done". (Include spreadsheet 
 
 Use this prompt as the agent's instruction set. Always adhere to the ReAct trace format and rely on the tool outputs for facts.
 """
-ENFORCE_HUMAN_CONFIRMATION = ['GoogleSheets_AddNoteToCell', 'GoogleSheets_CreateSpreadsheet', 'GoogleSheets_UpdateCells', 'GoogleSheets_WriteToCell']
+ENFORCE_HUMAN_CONFIRMATION = ['GoogleSheets_AddNoteToCell', 'GoogleSheets_CreateSpreadsheet', 'GoogleSheets_UpdateCells', 'GoogleSheets_WriteToCell', 'GoogleSheets_CommentOnSpreadsheet', 'GoogleSheets_CreateOrEditSpreadsheet', 'GoogleSheets_DeleteComment', 'GoogleSheets_ReplyToComment', 'GoogleSheets_SaveSpreadsheet', 'GoogleSheets_SaveSpreadsheetComment']
